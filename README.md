@@ -1,4 +1,4 @@
-# Front Assist (AEB) with Point of No Return and Distance Warning – MATLAB/Simulink
+﻿# Front Assist (AEB) with Point of No Return and Distance Warning – MATLAB/Simulink
 
 A MATLAB/Simulink model of a **forward collision warning and autonomous emergency braking (AEB)**
 system in closed loop. The ego vehicle approaches a target (standing or braking). A front sensor
@@ -86,7 +86,7 @@ Then double-click the scope **Verlauf**. If `cfg`/`sc` are missing, the model's 
 
 ## Simulation result
 
-![Result](images/ergebnis.png)
+![Result](images/result.png)
 
 (Created with `bilderSpeichern = true` in `Start.m`.)
 

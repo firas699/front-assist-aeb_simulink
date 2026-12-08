@@ -1,4 +1,4 @@
-% Start.m - Startskript fuer Modell.slx (Front Assist / AEB)
+﻿% Start.m - Startskript fuer Modell.slx (Front Assist / AEB)
 % Ausfuehren: Start im Command Window eingeben oder auf "Run" klicken.
 
 % 1) In den Ordner wechseln, in dem dieses Skript liegt
@@ -9,7 +9,7 @@ close all;
 clear;
 clc;
 
-% Ergebnisbild nach images/ergebnis.png speichern?
+% Ergebnisbild nach images/result.png speichern?
 bilderSpeichern = false;
 
 % 3) Parameter laden (Szenario in Parameter.m anpassen)
@@ -60,7 +60,7 @@ legend({'AEB-Stufe (0..3)', 'Ego-Beschleunigung', 'Abstandswarnung (0..2)'}, 'Lo
 
 if bilderSpeichern
     if ~exist('images', 'dir'), mkdir('images'); end
-    saveas(f, fullfile('images', 'ergebnis.png'));
+    saveas(f, fullfile('images', 'result.png'));
 end
 
 disp('Simulation fertig. Scope "Verlauf" doppelklicken, um die Signale im Modell zu sehen.');
